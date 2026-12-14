@@ -66,3 +66,10 @@ footer{border-top:1px solid var(--line)}.footline{min-height:4.4rem;padding-bloc
 @media(max-width:650px){.worklist,.card.featured,.profile,.artgrid{grid-template-columns:1fr}.head{gap:.15rem}.head nav{width:100%}.hero{padding-top:2.35rem}.cover{min-height:10rem}.cover.photo img{height:11rem}.shell{width:min(100% - 1.65rem,70rem)}}
 @media(max-width:400px){.split{grid-template-columns:1fr}nav{gap:.25rem .65rem}}
 .profile img{width:100%;aspect-ratio:4 / 5;object-position:center 39%}
+
+.uimap{display:grid;grid-template-columns:1.05fr 1.2fr 1fr;gap:clamp(.25rem,1vw,.6rem);width:100%;font-size:clamp(.74rem,1.65vw,.94rem)}
+.uimap>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.18rem;min-height:6.5rem;min-width:0;padding:clamp(.25rem,1vw,.6rem);border:1px solid #7293b6;border-radius:.45rem;background:#213b58;color:#fff;overflow-wrap:break-word}
+.uimap .uimap-course{background:#265a47;border-color:#79b798}
+.uimap small{font-size:.68em;letter-spacing:.1em;color:#e1eeff}
+.uimap strong{font-size:inherit;line-height:1.2}
+.case .uimap{max-width:42rem}
